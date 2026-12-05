@@ -8,8 +8,7 @@
 </head>
 <body>
 <h1>Mazur Lab Wiki privacy policy</h1>
-<p>This policy applies to the Google Gemini version of Mazur Lab Wiki.</p>
-<p>Mazur Lab Wiki is an iPhone app for members of one research lab. It provides access to the lab's private MediaWiki. This policy explains what stays on your phone, what the lab's services receive, and how the optional Ask the wiki feature uses Google Gemini.</p>
+<p>Mazur Lab Wiki is an iPhone app for members of one research lab. It provides access to the lab's private MediaWiki. This policy explains what stays on your phone, what the lab's services receive, and which services power the optional Ask the wiki feature.</p>
 <p>The app has no advertising or third-party analytics SDK. The developer does not sell user data or use it for advertising or ad tracking.</p>
 
 <h2>Reading, search and saved information</h2>
@@ -18,12 +17,12 @@
 
 <h2>Information received by the lab's services</h2>
 <p>The lab's private wiki server receives your wiki account name and password for login, requests needed to update pages or open files, and changes to task checkboxes. Checkbox changes are saved as wiki edits under your account and can be seen by other authorized lab members.</p>
-<p>The wiki web server keeps request logs containing the time, the device's address on the lab network, and the requested address. These logs do not have a scheduled deletion or rotation period. The assistant also keeps limited error and service records, such as an error time, error type or request status. It does not intentionally save question and answer bodies in a persistent conversation log. This does not describe what Google retains.</p>
+<p>The wiki web server keeps request logs containing the time, the device's address on the lab network, and the requested address. These logs do not have a scheduled deletion or rotation period. The assistant also keeps limited error and service records, such as an error time, error type or request status. It does not intentionally save question and answer bodies in a persistent conversation log. Provider retention is described below.</p>
 <p>Live wiki access requires an existing lab account and access to the lab's private Tailscale network. Tailscale is a separate service and app used to reach the server.</p>
 
-<h2>Ask the wiki and Google Gemini</h2>
-<p>Ask the wiki uses Google's paid Gemini API to generate answers. Google is separate from the lab.</p>
-<p>Before this app sends your first live Ask request, it displays a disclosure and asks for permission. If you allow it, the app sends the request to the lab's server. The server sends Google:</p>
+<h2>Ask the wiki</h2>
+<p>The website and iPhone versions that name Claude Sonnet use the Anthropic API to generate answers. Versions that name Google Gemini use Google's paid Gemini API. Both providers are separate from the lab.</p>
+<p>Before the app sends a live Ask request, the Claude Sonnet version discloses who receives the data and asks for permission for that provider. If you allow it, the app sends the request to the lab's server, which sends the following information to the provider identified in the app.</p>
 <ul>
 <li>Your question and up to six earlier question-and-answer exchanges from the same conversation.</li>
 <li>Your wiki account name and, when available, your name and task-page context, so questions about your tasks can be answered.</li>
@@ -33,23 +32,24 @@
 <p>Choosing Not now leaves reading, local search and task features available. You can change your Ask permission in Settings. Turning it off stops this app from sending new questions and your identity as the requester. It does not recall information already sent.</p>
 
 <h2>Separate wiki processing and excluded pages</h2>
-<p>The wiki's articles can contain members' names, task assignments and other lab information. Separately from your app's Ask permission, the lab server sends included article text to Google when other members use Ask from the app or wiki website. Your choice in this app only controls your own app requests.</p>
+<p>The wiki's articles can contain members' names, task assignments and other lab information. Separately from your app's Ask permission, the lab server sends included article text to the relevant provider when other members use Ask from the app or wiki website. Your choice in this app only controls your own app requests.</p>
 <p>The assistant excludes articles directly marked <code>[[Category:Not for AI]]</code> from its reference text. The lab's credentials page is excluded from the reference text. To request exclusion of another page or discuss information about you in the wiki, contact the lab administrator through the support page below.</p>
 <p>Excluding a page does not remove information someone types or pastes into a question, remove information from earlier chat messages, or recall prior transfers. Do not put passwords, API keys, tokens or other login credentials in Ask.</p>
 
-<h2>Google's data handling</h2>
+<h2>AI providers' data handling</h2>
+<p>Anthropic does not use API data for training unless separately agreed. Its standard <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">API retention policy</a> provides for deletion of inputs and outputs within 30 days, with exceptions for different agreed terms, longer-retention features, policy enforcement and legal obligations.</p>
 <p>Under its <a href="https://ai.google.dev/gemini-api/terms#data-use-paid">paid Gemini API terms</a>, Google does not use prompts or responses to improve its products. It logs them for a limited period for safety enforcement and required legal or regulatory disclosures. Data may be stored or cached in countries where Google or its agents operate. Google's terms do not specify a fixed deletion date for those logs.</p>
 
 <h2>Retention, removal and account requests</h2>
 <ul>
 <li><b>On your phone:</b> logging out removes the app's saved pages and files and deletes its saved wiki password from Keychain. Log out before deleting the app; we do not promise that uninstalling alone clears Keychain items.</li>
 <li><b>On the wiki:</b> account information and edits remain until handled by the lab administrator under the wiki's retention and access arrangements. Contact the administrator to request access, correction, account removal or deletion of information. Removing an account does not by itself guarantee removal of its edit history.</li>
-<li><b>At Google:</b> switching Ask off does not delete prior provider data. We cannot directly delete provider-held copies through this app. Contact the administrator so a request can be raised with Google; we do not guarantee the outcome or timing.</li>
+<li><b>At the AI provider:</b> switching Ask off does not delete prior provider data. We cannot directly delete provider-held copies through this app. Contact the administrator to discuss a request to the provider.</li>
 </ul>
-<p>Requests sent before the December 2, 2026 provider change remain subject to the terms of the service that received them.</p>
+<p>Earlier requests remain subject to the terms of the service that received them.</p>
 
 <h2>Demo mode</h2>
-<p>Try the demo uses bundled fictional Example Lab pages and fixed sample Ask answers. It does not contact the lab server or Google. Its permission screen demonstrates the live feature's choice but does not send demo questions to an AI provider.</p>
+<p>Try the demo uses bundled fictional Example Lab pages and fixed sample Ask answers. The demo runs on the phone. Its permission screen demonstrates the live feature's choice.</p>
 
 <h2>Contact and changes</h2>
 <p>For privacy questions, page-exclusion requests, corrections or deletion requests, use the contact address on the <a href="https://sgjlee0520.github.io/mazur-lab-wiki/">Mazur Lab Wiki support page</a>. This policy will be updated when the app's or lab services' practices change.</p>
