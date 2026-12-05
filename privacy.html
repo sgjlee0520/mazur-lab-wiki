@@ -22,7 +22,7 @@
 
 <h2>Ask the wiki</h2>
 <p>The website and iPhone versions that name Claude Sonnet use the Anthropic API to generate answers. Versions that name Google Gemini use Google's paid Gemini API. Both providers are separate from the lab.</p>
-<p>Before the app sends a live Ask request, the Claude Sonnet version discloses who receives the data and asks for permission for that provider. If you allow it, the app sends the request to the lab's server, which sends the following information to the provider identified in the app.</p>
+<p>Ask requires permission for the specific provider before sending a live request. The App Store version asks in the app. For internal TestFlight, the lab records permission separately for each tester's wiki account. If you allow it, the app sends the request to the lab's server, which sends the following information to the identified provider.</p>
 <ul>
 <li>Your question and up to six earlier question-and-answer exchanges from the same conversation.</li>
 <li>Your wiki account name and, when available, your name and task-page context, so questions about your tasks can be answered.</li>
